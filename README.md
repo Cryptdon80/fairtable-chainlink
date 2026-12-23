@@ -204,4 +204,4 @@ Tests: `tests/super.test.mjs`, included in `npm test`. Sample data only, no paym
 
 ## Chainlink update (23 Dec 2026)
 
-FairTable Chainlink build deployed to GitHub Pages: https://cryptdon80.github.io/fairtable-chainlink/ . This build adds chainlink.js and chainlink.css alongside the brand-creator deal app, with the morphing hamburger panel and rotating SEAL words (Deadline, Usage rights, Exclusivity, Revisions, Kill fee, Everything) verified live. Contact: stillj046@gmail.com.
+FairTable Chainlink build deployed to GitHub Pages: https://cryptdon80.github.io/fairtable-chainlink/ . This build adds chainlink.js and chainlink.css alongside the brand-creator deal app, with the morphing hamburger panel and rotating AGREE words (Price, Deliverables, Deadline, Revisions, Usage rights, Everything) verified live. Contact: stillj046@gmail.com.
