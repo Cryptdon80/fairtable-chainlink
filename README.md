@@ -200,3 +200,8 @@ Three deterministic tools in `super.js`, shown in the New tools section on the h
 3. Coalition brief pool. Small brands pool one creator fee with separate caps and approvals. Shares are pro rata by cap, never past a cap, cent exact, and any shortfall is stated instead of spread.
 
 Tests: `tests/super.test.mjs`, included in `npm test`. Sample data only, no payment, escrow or sign in added.
+
+
+## Chainlink update (23 Dec 2026)
+
+FairTable Chainlink build deployed to GitHub Pages: https://cryptdon80.github.io/fairtable-chainlink/ . This build adds chainlink.js and chainlink.css alongside the brand-creator deal app, with the morphing hamburger panel and rotating SEAL words (Deadline, Usage rights, Exclusivity, Revisions, Kill fee, Everything) verified live. Contact: stillj046@gmail.com.
